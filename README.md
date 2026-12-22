@@ -15,6 +15,10 @@ Busy support teams lose time and goodwill in the same places:
 - an unhappy customer is spotted only after they complain to someone senior,
 - bug reports reach developers without steps to reproduce.
 
+## How it works
+
+![Who does what: Claude reads and drafts, a person checks and sends](docs/how-it-works.svg)
+
 ## What it does
 
 For each ticket:

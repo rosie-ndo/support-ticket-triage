@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1020" viewBox="0 0 900 1020" role="img" aria-label="How support ticket triage works: a person pastes a ticket, Claude reads it, decides type, urgency and mood, picks a next step and drafts a note, reply and bug report; a person reviews and sends. Claude never sends anything.">
+  <defs>
+    <style>
+      .t { font-family: "Cascadia Mono", Consolas, "SF Mono", Menlo, monospace; }
+      .title { font-size: 24px; font-weight: 700; fill: #f1f3f5; letter-spacing: 2px; }
+      .sub { font-size: 15px; fill: #9aa5b1; }
+      .h { font-size: 17px; font-weight: 700; fill: #f1f3f5; }
+      .b { font-size: 13.5px; fill: #9aa5b1; }
+      .tag { font-size: 12px; font-weight: 700; }
+      .box { fill: #161b22; stroke: #3a434e; stroke-width: 1.5; }
+      .gate { fill: #13221a; stroke: #3fb97a; stroke-width: 2; }
+      .line { stroke: #56606b; stroke-width: 1.5; stroke-dasharray: 5 5; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="900" height="1020" fill="#0d1117"/>
+
+  <g class="t">
+    <text x="450" y="52" text-anchor="middle" class="title">SUPPORT TICKET TRIAGE <tspan fill="#f08a4b">·</tspan> WHO DOES WHAT</text>
+    <g font-size="14">
+      <rect x="318" y="72" width="12" height="12" rx="2" fill="#f08a4b"/><text x="338" y="83" fill="#c9d1d9">claude</text>
+      <rect x="418" y="72" width="12" height="12" rx="2" fill="#3fb97a"/><text x="438" y="83" fill="#c9d1d9">person</text>
+      <rect x="518" y="72" width="12" height="12" rx="2" fill="none" stroke="#3fb97a" stroke-width="2"/><text x="538" y="83" fill="#c9d1d9">gate</text>
+    </g>
+    <text x="450" y="118" text-anchor="middle" class="sub">claude <tspan fill="#f08a4b">reads and drafts</tspan> · a <tspan fill="#3fb97a">person checks and sends</tspan></text>
+
+    <!-- connectors -->
+    <path class="line" d="M450 214 V246"/>
+    <path class="line" d="M450 326 V346 M165 346 H735 M165 346 V366 M450 346 V366 M735 346 V366"/>
+    <path class="line" d="M165 446 V466 M450 446 V466 M735 446 V466 M165 466 H735 M450 466 V486"/>
+    <path class="line" d="M450 566 V598"/>
+    <path class="line" d="M450 694 V726"/>
+    <path class="line" d="M450 806 V838"/>
+    <path class="line" d="M735 446 V500 H840 V880 H670"/>
+
+    <!-- 1 person pastes -->
+    <rect x="270" y="144" width="360" height="70" rx="8" class="box"/>
+    <text x="292" y="174" class="h">PERSON · support team</text>
+    <text x="292" y="198" class="b">pastes the ticket, all messages</text>
+    <rect x="560" y="132" width="78" height="24" rx="5" fill="#0d1117" stroke="#3fb97a"/>
+    <text x="599" y="149" text-anchor="middle" class="tag" fill="#3fb97a">person</text>
+
+    <!-- 2 read -->
+    <rect x="230" y="246" width="440" height="80" rx="8" class="box"/>
+    <text x="252" y="278" class="h">READ THE THREAD</text>
+    <text x="252" y="302" class="b">oldest first · what was already asked</text>
+    <text x="252" y="320" class="b">what the customer already agreed</text>
+    <rect x="590" y="234" width="78" height="24" rx="5" fill="#0d1117" stroke="#f08a4b"/>
+    <text x="629" y="251" text-anchor="middle" class="tag" fill="#f08a4b">claude</text>
+
+    <!-- 3 type / urgency / mood -->
+    <rect x="40" y="366" width="250" height="80" rx="8" class="box"/>
+    <text x="60" y="398" class="h">TYPE</text>
+    <text x="60" y="422" class="b">bug · feature · how-to</text>
+    <text x="60" y="440" class="b">access · not enough info</text>
+
+    <rect x="325" y="366" width="250" height="80" rx="8" class="box"/>
+    <text x="345" y="398" class="h">URGENCY</text>
+    <text x="345" y="422" class="b">urgent or normal</text>
+    <text x="345" y="440" class="b">privacy concern = urgent</text>
+
+    <rect x="610" y="366" width="250" height="80" rx="8" class="box"/>
+    <text x="630" y="398" class="h">MOOD</text>
+    <text x="630" y="422" class="b">calm · frustrated · at risk</text>
+    <text x="630" y="440" class="b">quotes the words</text>
+
+    <!-- 4 next step -->
+    <rect x="230" y="486" width="440" height="80" rx="8" class="box"/>
+    <text x="252" y="518" class="h">NEXT STEP AND OWNER</text>
+    <text x="252" y="542" class="b">answer · ask (max 3) · raise bug</text>
+    <text x="252" y="560" class="b">log request · escalate</text>
+    <rect x="590" y="474" width="78" height="24" rx="5" fill="#0d1117" stroke="#f08a4b"/>
+    <text x="629" y="491" text-anchor="middle" class="tag" fill="#f08a4b">claude</text>
+
+    <!-- 5 drafts -->
+    <rect x="230" y="598" width="440" height="96" rx="8" class="box"/>
+    <text x="252" y="630" class="h">DRAFTS</text>
+    <text x="252" y="654" class="b">internal note · customer reply</text>
+    <text x="252" y="672" class="b">bug report with steps</text>
+    <text x="252" y="690" class="b" fill="#d29922">guesses marked "Not yet confirmed"</text>
+    <rect x="590" y="586" width="78" height="24" rx="5" fill="#0d1117" stroke="#f08a4b"/>
+    <text x="629" y="603" text-anchor="middle" class="tag" fill="#f08a4b">claude</text>
+
+    <!-- 6 gate -->
+    <rect x="230" y="726" width="440" height="80" rx="8" class="gate"/>
+    <text x="252" y="758" class="h">REVIEW GATE</text>
+    <text x="252" y="782" class="b">person checks, edits, approves</text>
+    <text x="252" y="800" class="b">claude stops here</text>
+    <rect x="686" y="752" width="104" height="26" rx="5" fill="#173d2a"/>
+    <text x="738" y="770" text-anchor="middle" class="tag" fill="#3fb97a">✓ approved</text>
+
+    <!-- 7 send -->
+    <rect x="230" y="838" width="440" height="80" rx="8" class="box"/>
+    <text x="252" y="870" class="h">PERSON SENDS</text>
+    <text x="252" y="894" class="b">from your own support tool</text>
+    <text x="252" y="912" class="b">raises the bug · tells the team lead</text>
+    <rect x="590" y="826" width="78" height="24" rx="5" fill="#0d1117" stroke="#3fb97a"/>
+    <text x="629" y="843" text-anchor="middle" class="tag" fill="#3fb97a">person</text>
+
+    <text x="845" y="690" class="b" fill="#f85149" transform="rotate(90 845 690)" text-anchor="middle">at risk → team lead</text>
+
+    <line x1="40" y1="952" x2="860" y2="952" stroke="#21262d"/>
+    <text x="450" y="984" text-anchor="middle" class="sub">claude never sends, posts or closes anything · works from pasted text only</text>
+  </g>
+</svg>
