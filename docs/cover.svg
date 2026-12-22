@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Support ticket triage: from a ticket to a clear next step and a draft reply">
+  <rect width="1280" height="420" fill="#14213d"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="80" y="110" fill="#ffffff" font-size="52" font-weight="700">Support ticket triage</text>
+    <text x="80" y="160" fill="#c9d3e6" font-size="26">A Claude skill that turns a ticket into a next step and a draft reply</text>
+
+    <rect x="80" y="210" width="420" height="150" rx="14" fill="#22325a"/>
+    <text x="108" y="252" fill="#9fb0cf" font-size="20">Ticket</text>
+    <text x="108" y="292" fill="#ffffff" font-size="22" font-style="italic">"Still blank. This is the</text>
+    <text x="108" y="324" fill="#ffffff" font-size="22" font-style="italic">third day now..."</text>
+
+    <path d="M540 285 L640 285" stroke="#fca311" stroke-width="6" stroke-linecap="round"/>
+    <path d="M622 265 L644 285 L622 305" fill="none" stroke="#fca311" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="680" y="210" width="520" height="150" rx="14" fill="#ffffff"/>
+    <g font-size="21" fill="#14213d">
+      <text x="708" y="252"><tspan font-weight="700">Type:</tspan> Bug</text>
+      <text x="708" y="286"><tspan font-weight="700">Mood:</tspan> <tspan fill="#c1121f" font-weight="700">At risk</tspan></text>
+      <text x="708" y="320"><tspan font-weight="700">Next:</tspan> Raise bug, tell team lead</text>
+      <text x="708" y="352"><tspan font-weight="700">Draft:</tspan> note, reply, bug report</text>
+    </g>
+  </g>
+</svg>
