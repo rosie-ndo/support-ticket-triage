@@ -33,6 +33,19 @@ It also keeps personal details out of notes and bug reports, and treats privacy 
 - [A frustrated customer with a bug](examples/frustrated-customer-bug.md): spots the risk, raises the bug and offers a workaround.
 - [A how-to question that looks like a feature request](examples/how-to-question.md): answers with steps instead of logging a feature nobody needs.
 
+## Decisions I made
+
+- **It never sends anything.** A person reviews every note and reply. A wrong answer sent to an unhappy customer costs more than the time saved.
+- **Flag the customer's mood, not just the problem.** A simple fix can still need the team lead if the customer is about to complain to someone senior. It quotes the words, so the person can judge for themselves.
+- **Mark guesses as "Not yet confirmed".** It cannot see your product or other tickets, so it says what it is assuming instead of sounding certain.
+- **No fix dates in replies.** Promising a date support does not control damages trust when it slips.
+
+## Limits
+
+- It works from pasted text only. It cannot check your product, your known issues or other customers' tickets. The person must do the checks it lists.
+- It can mistake a how-to question for a bug, or the reverse, when the ticket is unclear. It says so when it is unsure.
+- Check your organisation's rules before pasting real customer tickets into any AI tool.
+
 ## Install
 
 ### Claude Code
