@@ -105,7 +105,7 @@
     <text x="252" y="630" class="h">DRAFTS</text>
     <text x="252" y="654" class="b">internal note · customer reply</text>
     <text x="252" y="672" class="b">bug report with steps</text>
-    <text x="252" y="690" class="b" fill="#d29922">guesses marked "Not yet confirmed"</text>
+    <text x="252" y="690" class="b" style="fill:#d29922">guesses marked "Not yet confirmed"</text>
     <rect x="590" y="586" width="78" height="24" rx="5" fill="#0d1117" stroke="#f08a4b"/>
     <text x="629" y="603" text-anchor="middle" class="tag" fill="#f08a4b">claude</text>
 
@@ -125,7 +125,7 @@
     <rect x="590" y="826" width="78" height="24" rx="5" fill="#0d1117" stroke="#3fb97a"/>
     <text x="629" y="843" text-anchor="middle" class="tag" fill="#3fb97a">person</text>
 
-    <text x="845" y="690" class="b" fill="#f85149" transform="rotate(90 845 690)" text-anchor="middle">at risk → team lead</text>
+    <text x="845" y="690" class="b" style="fill:#f85149" transform="rotate(90 845 690)" text-anchor="middle">at risk → team lead</text>
 
     <line x1="40" y1="952" x2="860" y2="952" stroke="#21262d"/>
     <text x="450" y="984" text-anchor="middle" class="sub">claude never sends, posts or closes anything · works from pasted text only</text>
