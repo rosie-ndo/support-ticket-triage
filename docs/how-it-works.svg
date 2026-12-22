@@ -10,7 +10,17 @@
       .box { fill: #161b22; stroke: #3a434e; stroke-width: 1.5; }
       .gate { fill: #13221a; stroke: #3fb97a; stroke-width: 2; }
       .line { stroke: #56606b; stroke-width: 1.5; stroke-dasharray: 5 5; fill: none; }
+      .s1,.s2,.s3,.s4,.s5,.s7 { animation: glow 8s linear infinite; }
+      .s6 { animation: glowg 8s linear infinite; animation-delay: 6.7s; }
+      .s1 { animation-delay: 0s; } .s2 { animation-delay: 1.2s; } .s3 { animation-delay: 2.6s; }
+      .s4 { animation-delay: 4s; } .s5 { animation-delay: 5.3s; } .s7 { animation-delay: 7.9s; }
+      @keyframes glow { 0% { stroke: #f08a4b; stroke-width: 3; } 12% { stroke: #3a434e; stroke-width: 1.5; } 100% { stroke: #3a434e; stroke-width: 1.5; } }
+      @keyframes glowg { 0% { stroke: #7ee2a8; stroke-width: 4; } 14% { stroke: #3fb97a; stroke-width: 2; } 100% { stroke: #3fb97a; stroke-width: 2; } }
+      .line { animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -10; } }
+      @media (prefers-reduced-motion: reduce) { .s1,.s2,.s3,.s4,.s5,.s6,.s7,.line { animation: none; } }
     </style>
+    <filter id="glow" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
 
   <rect width="900" height="1020" fill="#0d1117"/>
@@ -33,15 +43,33 @@
     <path class="line" d="M450 806 V838"/>
     <path class="line" d="M735 446 V500 H840 V880 H670"/>
 
+  </g>
+  <!-- moving dots -->
+  <circle r="6" fill="#fff4e6" filter="url(#glow)">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M450 179 V878"/>
+  </circle>
+  <circle r="5" fill="#fff4e6" filter="url(#glow)" opacity="0">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M450 346 H165 V406" keyPoints="0;0;1;1" keyTimes="0;0.239;0.325;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.238;0.239;0.325;0.326;1"/>
+  </circle>
+  <circle r="5" fill="#fff4e6" filter="url(#glow)" opacity="0">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M450 346 H735 V406" keyPoints="0;0;1;1" keyTimes="0;0.239;0.325;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.238;0.239;0.325;0.326;1"/>
+  </circle>
+  <circle r="5" fill="#f85149" filter="url(#glow)" opacity="0">
+    <animateMotion dur="8s" repeatCount="indefinite" path="M735 446 V500 H840 V880 H670" keyPoints="0;0;1;1" keyTimes="0;0.33;0.97;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="8s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0;0.329;0.33;0.97;0.971;1"/>
+  </circle>
+  <g class="t">
     <!-- 1 person pastes -->
-    <rect x="270" y="144" width="360" height="70" rx="8" class="box"/>
+    <rect x="270" y="144" width="360" height="70" rx="8" class="box s1"/>
     <text x="292" y="174" class="h">PERSON · support team</text>
     <text x="292" y="198" class="b">pastes the ticket, all messages</text>
     <rect x="560" y="132" width="78" height="24" rx="5" fill="#0d1117" stroke="#3fb97a"/>
     <text x="599" y="149" text-anchor="middle" class="tag" fill="#3fb97a">person</text>
 
     <!-- 2 read -->
-    <rect x="230" y="246" width="440" height="80" rx="8" class="box"/>
+    <rect x="230" y="246" width="440" height="80" rx="8" class="box s2"/>
     <text x="252" y="278" class="h">READ THE THREAD</text>
     <text x="252" y="302" class="b">oldest first · what was already asked</text>
     <text x="252" y="320" class="b">what the customer already agreed</text>
@@ -49,23 +77,23 @@
     <text x="629" y="251" text-anchor="middle" class="tag" fill="#f08a4b">claude</text>
 
     <!-- 3 type / urgency / mood -->
-    <rect x="40" y="366" width="250" height="80" rx="8" class="box"/>
+    <rect x="40" y="366" width="250" height="80" rx="8" class="box s3"/>
     <text x="60" y="398" class="h">TYPE</text>
     <text x="60" y="422" class="b">bug · feature · how-to</text>
     <text x="60" y="440" class="b">access · not enough info</text>
 
-    <rect x="325" y="366" width="250" height="80" rx="8" class="box"/>
+    <rect x="325" y="366" width="250" height="80" rx="8" class="box s3"/>
     <text x="345" y="398" class="h">URGENCY</text>
     <text x="345" y="422" class="b">urgent or normal</text>
     <text x="345" y="440" class="b">privacy concern = urgent</text>
 
-    <rect x="610" y="366" width="250" height="80" rx="8" class="box"/>
+    <rect x="610" y="366" width="250" height="80" rx="8" class="box s3"/>
     <text x="630" y="398" class="h">MOOD</text>
     <text x="630" y="422" class="b">calm · frustrated · at risk</text>
     <text x="630" y="440" class="b">quotes the words</text>
 
     <!-- 4 next step -->
-    <rect x="230" y="486" width="440" height="80" rx="8" class="box"/>
+    <rect x="230" y="486" width="440" height="80" rx="8" class="box s4"/>
     <text x="252" y="518" class="h">NEXT STEP AND OWNER</text>
     <text x="252" y="542" class="b">answer · ask (max 3) · raise bug</text>
     <text x="252" y="560" class="b">log request · escalate</text>
@@ -73,7 +101,7 @@
     <text x="629" y="491" text-anchor="middle" class="tag" fill="#f08a4b">claude</text>
 
     <!-- 5 drafts -->
-    <rect x="230" y="598" width="440" height="96" rx="8" class="box"/>
+    <rect x="230" y="598" width="440" height="96" rx="8" class="box s5"/>
     <text x="252" y="630" class="h">DRAFTS</text>
     <text x="252" y="654" class="b">internal note · customer reply</text>
     <text x="252" y="672" class="b">bug report with steps</text>
@@ -82,7 +110,7 @@
     <text x="629" y="603" text-anchor="middle" class="tag" fill="#f08a4b">claude</text>
 
     <!-- 6 gate -->
-    <rect x="230" y="726" width="440" height="80" rx="8" class="gate"/>
+    <rect x="230" y="726" width="440" height="80" rx="8" class="gate s6"/>
     <text x="252" y="758" class="h">REVIEW GATE</text>
     <text x="252" y="782" class="b">person checks, edits, approves</text>
     <text x="252" y="800" class="b">claude stops here</text>
@@ -90,7 +118,7 @@
     <text x="738" y="770" text-anchor="middle" class="tag" fill="#3fb97a">✓ approved</text>
 
     <!-- 7 send -->
-    <rect x="230" y="838" width="440" height="80" rx="8" class="box"/>
+    <rect x="230" y="838" width="440" height="80" rx="8" class="box s7"/>
     <text x="252" y="870" class="h">PERSON SENDS</text>
     <text x="252" y="894" class="b">from your own support tool</text>
     <text x="252" y="912" class="b">raises the bug · tells the team lead</text>
